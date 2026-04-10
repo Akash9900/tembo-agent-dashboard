@@ -4,7 +4,7 @@ A feature concept for [Tembo](https://tembo.io) — observability for autonomous
 
 Engineering teams using Tembo's background agents need visibility into what their agents are doing, whether they're helping, and where they're burning tokens. This dashboard answers those questions.
 
-**[Live Demo →](https://tembo-agent-dashboard.vercel.app)**
+**[Live Demo →](https://tembo-agent-dashboard.vercel.app)** · **[Source →](https://github.com/Akash9900/tembo-agent-dashboard)**
 
 ## What it shows
 

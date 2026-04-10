@@ -91,7 +91,7 @@ export function Dashboard() {
             </a>{" "}
             by{" "}
             <a
-              href="https://github.com/akash"
+              href="https://github.com/Akash9900/tembo-agent-dashboard"
               className="text-zinc-400 underline-offset-4 hover:text-zinc-300 hover:underline"
               target="_blank"
               rel="noopener noreferrer"
